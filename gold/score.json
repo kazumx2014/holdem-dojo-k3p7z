@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-04",
-  "generated_at": "2026-12-05 09:26",
+  "generated_at": "2026-12-05 12:31",
   "demo": false,
   "timing_index": 47.9,
   "timing_label": "中立",
@@ -460,7 +460,7 @@
       }
     ],
     "met_count": 1,
-    "p_bottom": 0.15481530012152994,
+    "p_bottom": 0.1548153001215299,
     "base_rate": 0.33725761772853186,
     "n_train": 1444,
     "in_drawdown": true
@@ -474,7 +474,7 @@
     "ref_time": "12/05 03:30",
     "chg": 0.00943,
     "implied": 3856.14,
-    "age_min": 151,
+    "age_min": 337,
     "fx_chg": -0.00142,
     "implied_jpy_factor": 1.008,
     "implied_dd52": -0.27494,
