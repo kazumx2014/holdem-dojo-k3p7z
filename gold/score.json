@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-11",
-  "generated_at": "2026-12-12 09:47",
+  "generated_at": "2026-12-12 11:57",
   "demo": false,
   "timing_index": 52.0,
   "timing_label": "中立",
@@ -475,7 +475,7 @@
     "ref_time": "12/12 03:30",
     "chg": 0.00168,
     "implied": 3759.71,
-    "age_min": 172,
+    "age_min": 302,
     "fx_chg": -0.00118,
     "implied_jpy_factor": 1.0005,
     "implied_dd52": -0.29307,
