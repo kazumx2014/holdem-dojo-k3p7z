@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-11",
-  "generated_at": "2026-12-13 09:20",
+  "generated_at": "2026-12-14 07:45",
   "demo": false,
   "timing_index": 53.1,
   "timing_label": "中立",
@@ -64,7 +64,7 @@
     "rate_exp": 0.64,
     "wti": 84.21,
     "gold_sp_ratio": 0.5298,
-    "gold_silver_ratio": 86.4756,
+    "gold_silver_ratio": 85.7035,
     "usdjpy": 161.56
   },
   "watch": {
@@ -475,7 +475,7 @@
     "ref_time": "12/12 03:30",
     "chg": -0.00091,
     "implied": 3740.3,
-    "age_min": 1586,
+    "age_min": 2930,
     "fx_chg": -0.00118,
     "implied_jpy_factor": 0.99792,
     "implied_dd52": -0.29672,
