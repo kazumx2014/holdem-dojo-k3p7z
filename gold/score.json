@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-31",
-  "generated_at": "2027-01-01 09:40",
+  "generated_at": "2027-01-01 11:37",
   "demo": false,
   "timing_index": 55.4,
   "timing_label": "やや買い",
@@ -457,7 +457,7 @@
       }
     ],
     "met_count": 1,
-    "p_bottom": 0.14692032962208698,
+    "p_bottom": 0.14692032962208693,
     "base_rate": 0.3331053351573187,
     "n_train": 1462,
     "in_drawdown": true
