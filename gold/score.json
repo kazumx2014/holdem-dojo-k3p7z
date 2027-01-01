@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-31",
-  "generated_at": "2027-01-02 00:59",
+  "generated_at": "2027-01-02 07:44",
   "demo": false,
   "timing_index": 55.0,
   "timing_label": "中立",
@@ -457,7 +457,7 @@
       }
     ],
     "met_count": 1,
-    "p_bottom": 0.14692032962208693,
+    "p_bottom": 0.14692032962208698,
     "base_rate": 0.3331053351573187,
     "n_train": 1462,
     "in_drawdown": true
